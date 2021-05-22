@@ -4,3 +4,6 @@
 
 # APIs
 * We used [OpenWeatherMap](https://openweathermap.org/) for all of our API data.
+
+# Deployment
+* [Netlify.com](https://www.netlify.com/)
